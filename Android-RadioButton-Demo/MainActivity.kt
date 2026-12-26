@@ -1,6 +1,5 @@
 package com.example.radiobuttons
 
-
 import android.os.Bundle
 import android.widget.RadioButton
 import android.widget.RadioGroup
